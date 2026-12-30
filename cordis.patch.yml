@@ -33,6 +33,7 @@
         enabled: true
         excludePresets: []
         includeModels: []
+        injectModelRules: []
         autoApplyOnStart: false
         autoUpdateOnStart: false
         autoRevertOnMissing: false
